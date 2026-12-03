@@ -1,8 +1,8 @@
-version: 1.0.8
+version: 1.0.9
 files:
-  - url: https://github.com/jasundtv-maker/nadaverse-releases/releases/download/v1.0.8/NadaVerse-customer-1.0.8-x64.exe
-    sha512: tYKqKmNs5tMV3jCHV+CcyhUGlvt+npXUwHspPSt7TTSqhFoizk7XabTSRq2zcn3y67/QIOm5tl9YUV7HKwuw6w==
-    size: 1022308219
-path: https://github.com/jasundtv-maker/nadaverse-releases/releases/download/v1.0.8/NadaVerse-customer-1.0.8-x64.exe
-sha512: tYKqKmNs5tMV3jCHV+CcyhUGlvt+npXUwHspPSt7TTSqhFoizk7XabTSRq2zcn3y67/QIOm5tl9YUV7HKwuw6w==
-releaseDate: '2026-11-27T15:25:34.354Z'
+  - url: https://github.com/jasundtv-maker/nadaverse-releases/releases/download/v1.0.9/NadaVerse-customer-1.0.9-x64.exe
+    sha512: t9wmTzrhsO8l7wqJWDh5xMo5lOwOD3KTSIAiiBZasrwXHVRuQYkJM6TerjycndR/oth8yIfPPT7u4m+OX0tsaw==
+    size: 1028354092
+path: https://github.com/jasundtv-maker/nadaverse-releases/releases/download/v1.0.9/NadaVerse-customer-1.0.9-x64.exe
+sha512: t9wmTzrhsO8l7wqJWDh5xMo5lOwOD3KTSIAiiBZasrwXHVRuQYkJM6TerjycndR/oth8yIfPPT7u4m+OX0tsaw==
+releaseDate: '2026-12-03T07:17:57.588Z'
