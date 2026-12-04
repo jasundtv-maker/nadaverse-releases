@@ -1,8 +1,8 @@
-version: 1.0.9
+version: 1.0.10
 files:
-  - url: https://github.com/jasundtv-maker/nadaverse-releases/releases/download/v1.0.9/NadaVerse-customer-1.0.9-x64.exe
-    sha512: t9wmTzrhsO8l7wqJWDh5xMo5lOwOD3KTSIAiiBZasrwXHVRuQYkJM6TerjycndR/oth8yIfPPT7u4m+OX0tsaw==
-    size: 1028354092
-path: https://github.com/jasundtv-maker/nadaverse-releases/releases/download/v1.0.9/NadaVerse-customer-1.0.9-x64.exe
-sha512: t9wmTzrhsO8l7wqJWDh5xMo5lOwOD3KTSIAiiBZasrwXHVRuQYkJM6TerjycndR/oth8yIfPPT7u4m+OX0tsaw==
-releaseDate: '2026-12-03T07:17:57.588Z'
+  - url: https://github.com/jasundtv-maker/nadaverse-releases/releases/download/v1.0.10/JSN-Studio-PRO-customer-1.0.10-x64.exe
+    sha512: 5Ovn8fxDTvFIVXdd1O21RtuXbBMCoKM9lsjp4BVPZIRIN6Ir2SFvIKv/Y9BMgLrGRRHCWgZJzHdeqVqShbGmyQ==
+    size: 1067499088
+path: https://github.com/jasundtv-maker/nadaverse-releases/releases/download/v1.0.10/JSN-Studio-PRO-customer-1.0.10-x64.exe
+sha512: 5Ovn8fxDTvFIVXdd1O21RtuXbBMCoKM9lsjp4BVPZIRIN6Ir2SFvIKv/Y9BMgLrGRRHCWgZJzHdeqVqShbGmyQ==
+releaseDate: '2026-12-04T11:08:25.002Z'
